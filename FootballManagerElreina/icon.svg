@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128">
+  <rect width="128" height="128" fill="#080C14"/>
+  <circle cx="64" cy="64" r="50" fill="#1A2633" stroke="#1E90FF" stroke-width="3"/>
+  <text x="64" y="72" font-size="40" text-anchor="middle" fill="#FFFFFF" font-family="Arial">⚽</text>
+</svg>
